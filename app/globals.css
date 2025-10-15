@@ -1,0 +1,13 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+body {
+  /* A more vibrant, modern gradient for light mode */
+  @apply bg-gradient-to-br from-cyan-50 via-blue-50 to-violet-100;
+}
+
+.dark body {
+  /* A deep, cool gradient for dark mode */
+  @apply bg-gradient-to-br from-gray-900 via-slate-900 to-indigo-950;
+}
